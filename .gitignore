@@ -1,0 +1,7 @@
+# Word / Office temporary lock files
+~$*
+*.tmp
+
+# OS junk
+Thumbs.db
+.DS_Store
