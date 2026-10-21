@@ -5,3 +5,7 @@
 # OS junk
 Thumbs.db
 .DS_Store
+
+# Personal copies with my real phone number - never commit
+*-WithPhone.docx
+*-WithPhone.pdf
