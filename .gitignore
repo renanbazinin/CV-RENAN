@@ -9,3 +9,6 @@ Thumbs.db
 # Personal copies with my real phone number - never commit
 *-WithPhone.docx
 *-WithPhone.pdf
+
+# Ready-to-send copies (with phone)
+temp/
